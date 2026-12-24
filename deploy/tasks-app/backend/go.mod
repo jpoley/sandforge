@@ -3,7 +3,7 @@ module tasksapp
 go 1.25
 
 require (
-	github.com/go-chi/chi/v5 v5.1.0
+	github.com/go-chi/chi/v5 v5.4.0
 	github.com/jackc/pgx/v5 v5.7.2
 )
 
