@@ -16,7 +16,7 @@
 Sandforge is one self-contained binary. Pick whichever you prefer:
 
 ```bash
-# A) Go toolchain (Go 1.25+)
+# A) Go toolchain (Go 1.26.12+)
 go install github.com/jpoley/sandforge/cmd/sandforge@latest   # drops `sandforge` in $(go env GOPATH)/bin
 
 # B) Download a release binary, then put it on your PATH
