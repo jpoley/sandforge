@@ -31,7 +31,7 @@ go install github.com/jpoley/sandforge/cmd/sandforge@latest
 sandforge e2e                                # stand it up + run the WHOLE closed loop, validating every AC
 ```
 
-`go install` requires Go 1.25.4+ (see `go.mod`). No tagged releases are required for `@latest` to
+`go install` requires Go 1.26.12+ (see `go.mod`). No tagged releases are required for `@latest` to
 work — it resolves to the newest commit on `main` — but pre-built binaries (linux/darwin,
 amd64/arm64) are only published for tagged versions on the [Releases page](https://github.com/jpoley/sandforge/releases).
 
@@ -172,7 +172,7 @@ The binary is self-contained for this path.
 frontend unit tests (SC-8) and Playwright UI checks (SC-6/SC-7) run on the host via `verify.sh`
 (`npm ci` + `npx playwright`). Use `e2e --no-playwright` to skip the browser checks.
 **Final PR to a real upstream:** `gh` (GitHub) — used only by `sandforge upstream`.
-**To build from source:** Go 1.25+ and [mage](https://magefile.org). Tested on macOS / Apple
+**To build from source:** Go 1.26.12+ and [mage](https://magefile.org). Tested on macOS / Apple
 Silicon / Docker Desktop 29 and Docker 29 / Linux.
 
 ## Notes

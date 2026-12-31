@@ -9,7 +9,7 @@
 ARG ACT_BASE=ghcr.io/catthehacker/ubuntu:act-22.04
 FROM ${ACT_BASE}
 
-ARG GO_VERSION=1.25.4
+ARG GO_VERSION=1.26.12
 # TARGETARCH is an automatic build arg populated by BuildKit from the build platform
 # (arm64 on Apple Silicon, amd64 on x86_64). Declaring it WITHOUT a default lets BuildKit
 # inject the real arch — a hardcoded `=amd64` previously pulled an amd64 Go toolchain onto an

@@ -7,7 +7,7 @@
 #
 # NOTE: agent COMMANDS run inside this image. The seed echo-agents work as-is. To run a real CLI
 # (claude/codex), extend this image to install it (and mount its credentials), or use the host daemon.
-FROM golang:1.25-alpine AS build
+FROM golang:1.26-alpine AS build
 WORKDIR /src
 RUN apk add --no-cache git
 COPY go.mod go.sum ./

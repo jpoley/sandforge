@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # ---- build stage ----
-FROM golang:1.25-alpine AS build
+FROM golang:1.26-alpine AS build
 WORKDIR /src
 
 # Copy module files + vendored deps first for layer caching and a hermetic,
